@@ -1,5 +1,3 @@
-# HHS FTC Team Wiki
-
 This is the place where we will document information about getting FTC robots up and running. Information gets added to the wiki when:
 
 1. The information would help current programmers or future programmers solve a common problem
