@@ -8,4 +8,8 @@ This is the place where we will document information about getting FTC robots up
 
 Pages in this wiki are formatted using **Markdown**. Here is a great guide to check out if you are unfamiliar: https://guides.github.com/features/mastering-markdown/
 
+### Adding Images: A Note
+
+When you add images, you need to include a link to the image in order for it to render on the screen. To include our pictures, first upload them to the [images] folder in our repository. Then, get the link for it and use the GitHub Markdown image format to insert it into the page.
+
 
