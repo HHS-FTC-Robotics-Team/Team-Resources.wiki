@@ -12,4 +12,6 @@ Pages in this wiki are formatted using **Markdown**. Here is a great guide to ch
 
 When you add images, you need to include a link to the image in order for it to render on the screen. To include our pictures, first upload them to the [images] folder in our repository. Then, get the link for it and use the GitHub Markdown image format to insert it into the page.
 
+![GitHub Logo](Team-Resources/images/GitHub-Mark.png)
+
 
