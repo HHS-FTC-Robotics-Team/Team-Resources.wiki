@@ -6,4 +6,6 @@ This is the place where we will document information about getting FTC robots up
 4. The information is vital in case of critical failure, program crashes, mysterious problems, etc.
 5. The information is cool and needs to be documented somewhere
 
+Pages in this wiki are formatted using **Markdown**. Here is a great guide to check out if you are unfamiliar: https://guides.github.com/features/mastering-markdown/
+
 
