@@ -3,3 +3,6 @@
   * [9 Sept:](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/9-Sept:)
   * [14 Sept: Essential Variables & Movement](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/14-Sept:-Essential-Variables-&-Movement)
   * [16 Sept: 3 Axis Movement](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/16-Sept:-3-Axis-Movement)
+  * [21 Sept: Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/21-Sept:-Sensors)
+  * [23 Sept: TensorFlow](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/23-Sept:-TensorFlow)
+  * [28 Sept: Planning](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/28-Sept:-Planning)
