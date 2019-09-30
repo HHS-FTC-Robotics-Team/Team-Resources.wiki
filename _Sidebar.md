@@ -1,4 +1,5 @@
 * **[Documentation](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/Documentation)**
+* **[Basic Guide to Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Basic-Guide-to-Sensors)
 * **[Sessions](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/Sessions)**
   * [9 Sept:](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/9-Sept:)
   * [14 Sept: Essential Variables & Movement](https://github.com/HHS-FTC-Robotics-Team/Competition-Scripts/wiki/14-Sept:-Essential-Variables-&-Movement)
