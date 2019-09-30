@@ -1,1 +1,1 @@
-Description
+During this meeting we learned about the variables on the controller and how the values that the controller produces controls the power of each of the four motors on the robot. 
