@@ -14,4 +14,6 @@ When you add images, you need to include a link to the image in order for it to 
 
 ![GitHub Logo](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/GitHub-Mark.png)
 
+![Sample image](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/IMG_0990.jpg)
+
 
