@@ -7,4 +7,4 @@
   * [21 Sept: Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/21-Sept:-Sensors)
   * [23 Sept: TensorFlow](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/23-Sept:-TensorFlow)
   * [28 Sept: Planning](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/28-Sept:-Planning)
-  * [90 Degree Turn] (https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/90-Degree-Turn)
+  * [90 Degree Turn](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/90-Degree-Turn)
