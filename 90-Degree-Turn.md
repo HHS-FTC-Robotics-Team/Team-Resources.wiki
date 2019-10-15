@@ -7,4 +7,6 @@
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_160508.jpg)
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_161620(1).jpg)
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_161620.jpg)
+
 [90 Degree Turn Video](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_154415.mp4)
+
