@@ -1,3 +1,5 @@
+During this meeting, we tried to make our robot turn exactly 90 degrees around itself. We did this by using the encoders on our motors - if we knew how far each wheel needed to travel, we could write code that would have precise and reproducible results. First, we had to find out the circle that our wheels would travel on. We decided that the circle would have a diameter of the diagonal distance from wheel to the other on our robot.
+
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191005_112815(1).jpg)
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_152845.jpg)
 ![](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/images/20191007_152848.jpg)
