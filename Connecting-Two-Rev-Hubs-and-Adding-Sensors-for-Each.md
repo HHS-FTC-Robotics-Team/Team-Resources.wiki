@@ -18,7 +18,7 @@ Once (1) the two REV Hubs and the robot controller phone are connected and (2) t
 
 # Step 3: Upload Code & Test
 
-The code we used was adapted from [SampleColorTest.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/SampleColorSensor.java) and [SampleTouchSensor.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/SampleTouchSensor.java), both found in the "teamcode" folder of HHS-FTC-Robotics-Team's Team-Resources "Code" page. To see the full java program, see [DoubleRevHubSensorTest.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/DoubleRevHubSensorTest.java).
+The code used was adapted from [SampleColorTest.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/SampleColorSensor.java) and [SampleTouchSensor.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/SampleTouchSensor.java), both found in the "teamcode" folder of HHS-FTC-Robotics-Team's Team-Resources "Code" page. To see the full java program, see [DoubleRevHubSensorTest.java](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/blob/master/teamcode/DoubleRevHubSensorTest.java).
 
 ```java
 @TeleOp(name = "Sensor: MR Color", group = "Sensor")
@@ -28,4 +28,15 @@ public class TestDoubleDistance2 extends LinearOpMode {
   ColorSensor colorSensor;    // Hardware Device Object
   DigitalChannel digitalTouch;  // Hardware Device Object
 ```
-The code above uses our program name, "TestDoubleDistance2" and declares our sensors.
+The code above uses the program name "TestDoubleDistance2" and declares our sensor types.
+
+```java
+@Override
+  public void runOpMode() {
+      
+    // get a reference to our digitalTouch object.
+    digitalTouch = hardwareMap.get(DigitalChannel.class, "sensor_digital");
+    // get a reference to our ColorSensor object.
+    colorSensor = hardwareMap.get(ColorSensor.class, "sensor_range");
+```
+This code declares sensor names, which are used in the configuration file
