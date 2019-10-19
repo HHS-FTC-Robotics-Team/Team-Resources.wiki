@@ -47,4 +47,4 @@ You are now ready to use two Expansion Hubs with your robot. Congratulations!
 
 
 
-Page By: Anish Aradhey
+Wiki Page By: Anish Aradhey
