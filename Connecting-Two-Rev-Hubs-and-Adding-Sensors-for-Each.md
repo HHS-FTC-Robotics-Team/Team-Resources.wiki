@@ -1,8 +1,6 @@
 # How to Configure Two REV Hubs with Sensors
 
-[intro]
-
-[link to resource](www.google.com)
+This tutorial will cover how to connect and configure two REV Hubs together, which is useful for expanding the number of sensors and motors available to a robot. It will also cover the code used to test sensors on the two REV Hubs.
 
 # Step 1: Hardware Connections
 
