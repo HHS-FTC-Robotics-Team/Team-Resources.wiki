@@ -16,7 +16,7 @@ Use a 3-pin JST PH cable to connect the ports labeled "RS485" on the REV Hubs. N
 
 # Step 2: Configure Hardware Using Driver Station
 
-Once (1) the two REV Hubs and the robot controller phone are connected and (2) the driver controller phone and robot station phone are connected, create a new  configuration file. The phone will only list one Expansion Hub (the one connected to the robot controller phone). However, on you click on this REV Hub, the phone should detect to Expansion Hubs. Click on each REV Hub, configuring the connected sensor. The touch sensor should be set to port 1. Once the configuration is saved and activated successfully, both Hubs should display their addresses, each displaying both green and blue lights.
+Once (1) the two REV Hubs and the robot controller phone are connected and (2) the driver controller phone and robot station phone are connected, create a new  configuration file. The phone will only list one Expansion Hub (the one connected to the robot controller phone). However, on you click on this REV Hub, the phone should detect to Expansion Hubs. Click on each REV Hub, configuring the connected sensor. The touch sensor should be set to port 1. Once the configuration is saved and activated successfully, both Hubs should display their addresses, each displaying both green and blue lights. For more information on joining and configuring REV Hubs, see ["Using Two Expansion Hubs" by FTC Engineering](https://github.com/ftctechnh/ftc_app/wiki/Using-Two-Expansion-Hubs). 
 
 # Step 3: Upload Code & Test
 
