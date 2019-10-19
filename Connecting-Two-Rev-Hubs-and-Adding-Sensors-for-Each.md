@@ -1,0 +1,28 @@
+# How to Configure Two REV Hubs with Sensors
+
+[intro]
+
+[link to resource](www.google.com)
+
+# Step 1: Hardware Connections
+
+Step 1a: Changing REV Hub Addresses
+
+In order for the REV Hubs to be compatible, they must be set to different addresses. To determine the address of a REV Hub, connect the robot controller phone to the Hub and create a new configuration file. Once the file is activated, the LED on the REV Hub should display a long green light and then short blue lights. The number of the blue blinks corresponds to the address of the robot (by default, the REV Hub should have an address of 2). (For more on LED Blink Codes, see page 15-16 of the [REV Robotics Expansion Hub Guide](http://www.revrobotics.com/content/docs/REV-31-1153-GS.pdf)). To change the address of the REV Hubs, select "Settings" and then "Advanced Settings" from the dropdown on the driver station phone. Select "Expansion Hub Address Change" and then select a new address for the Expansion Hub. Make sure that the two Hubs have distinct addresses before proceeding.
+
+Step 1b: Physical Connections
+
+Use a 3-pin JST PH cable to connect the ports labeled "RS485" on the REV Hubs. Next use, a XT30 cable to connect the power port of one Hub to the power port of the other. Also, connect a 12V battery to the unused power port on one of the Hubs. Connect the robot controller phone to one of the Rev Hubs using a USB Type A male to type mini-B male cable and a Micro USB OTG adapter. For this tutorial, a the program tests a REV Robotics Color Sensor V3 and a REV Robotic Touch Sensor. Connect the color sensor to the 12C bus 0 on one REV Hub. Connect the touch sensor to the Digital "0-1" port on the other Hub. 
+
+# Step 2: Configure Hardware Using Driver Station
+
+[description]
+
+# Step 3: Upload Code & Test
+
+```java
+class SampleClass extends OpMode() {
+  telemetry.addDate('hello');
+}
+```
+
