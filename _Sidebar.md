@@ -8,3 +8,4 @@
   * [23 Sept: TensorFlow](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/23-Sept:-TensorFlow)
   * [28 Sept: Planning](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/28-Sept:-Planning)
   * [90 Degree Turn](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/90-Degree-Turn)
+  * [19 Oct: Connecting Two REV Hubs with Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Connecting-Two-Rev-Hubs-and-Adding-Sensors-for-Each) 
