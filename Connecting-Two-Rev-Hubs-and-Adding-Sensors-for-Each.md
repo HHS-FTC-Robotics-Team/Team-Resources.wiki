@@ -39,4 +39,10 @@ The code above uses the program name "TestDoubleDistance2" and declares our sens
     // get a reference to our ColorSensor object.
     colorSensor = hardwareMap.get(ColorSensor.class, "sensor_range");
 ```
-This code declares sensor names, which are used in the configuration file
+This code declares sensor names, which are used in the configuration file. 
+
+The rest of the code essentially uses sensor input to produce a variety of outputs, including the RGB values of the color detected and whether the touch sensor is pressed or not. When writing code, make sure that the correct sensor type is declared and that all errors are corrected.
+
+You are now ready to use two Expansion Hubs with your robot. Congratulations!
+
+Page By: Anish Aradhey
