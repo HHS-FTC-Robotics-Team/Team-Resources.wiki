@@ -1,0 +1,1 @@
+During this meeting, we worked on organizing our "Nav,java" class and created two new classes: "Find.java" and "Collector,java".
