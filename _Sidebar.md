@@ -11,4 +11,4 @@
   * [19 Oct: Connecting Two REV Hubs with Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Connecting-Two-Rev-Hubs-and-Adding-Sensors-for-Each) 
   * [9 November: Motor Testing and Autonomous Intro](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/19-November)
   * [23 November](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-23)
-  * [25 November](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-25)
+  * [25 November: TeleOp Control Layout](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-25)
