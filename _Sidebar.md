@@ -12,3 +12,4 @@
   * [9 November: Motor Testing and Autonomous Intro](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/19-November)
   * [23 November](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-23)
   * [25 November: TeleOp Control Layout](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-25)
+  * [2 Dec: Autonomous Testing](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Dec.-2:-Autonomous-Testing)
