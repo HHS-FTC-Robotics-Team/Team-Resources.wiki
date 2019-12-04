@@ -8,7 +8,9 @@
   * [23 Sept: TensorFlow](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/23-Sept:-TensorFlow)
   * [28 Sept: Planning](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/28-Sept:-Planning)
   * [90 Degree Turn](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/90-Degree-Turn)
-  * [19 Oct: Connecting Two REV Hubs with Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Connecting-Two-Rev-Hubs-and-Adding-Sensors-for-Each) 
+  * [5 Oct: Encoders](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/October-5,-2019:-Encoders-(position-&-power)-Auto.)
+  * [19 Oct: Connecting Two REV Hubs with Sensors](https://github.com/HHS-FTC-Robotics-Team/Team-
+Resources/wiki/Connecting-Two-Rev-Hubs-and-Adding-Sensors-for-Each) 
   * [9 Nov: Motor Testing and Autonomous Intro](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/19-November)
   * [23 Nov: Code Classes](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-23)
   * [25 Nov: TeleOp Control Layout](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-25)
