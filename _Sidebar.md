@@ -14,3 +14,4 @@
   * [23 Nov: Code Classes](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-23)
   * [25 Nov: TeleOp Control Layout](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/November-25)
   * [2 Dec: Autonomous Testing](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Dec.-2:-Autonomous-Testing)
+  * [21 Dec: Claw Positions](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Dec-21:-6383-Claw-Positions)
