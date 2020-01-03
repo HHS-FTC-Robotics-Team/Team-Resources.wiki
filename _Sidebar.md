@@ -16,3 +16,4 @@
   * [2 Dec: Autonomous Testing](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Dec.-2:-Autonomous-Testing)
   * [21 Dec: Claw Positions](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/Dec-21:-6383-Claw-Positions)
   * [27 Dec: Preparation](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/27-December)
+  * [3 Jan](https://github.com/HHS-FTC-Robotics-Team/Team-Resources/wiki/3-January-2020)
